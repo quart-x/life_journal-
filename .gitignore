@@ -1,0 +1,4 @@
+# Only daily summaries and this allowlist belong in this repository.
+/*
+!/.gitignore
+!/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md
